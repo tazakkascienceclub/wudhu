@@ -1,0 +1,17 @@
+/* Testimoni pengunjung (Supabase) */
+.muted{color:var(--mut)}.small{font-size:.85rem}
+.ts-h3{font-size:1.2rem}
+.ts-grid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:28px;align-items:start;padding-top:12px}
+@media (max-width:860px){.ts-grid{grid-template-columns:1fr}}
+.ts-form label{display:grid;gap:6px;margin-bottom:14px;font-size:.92rem;font-weight:500}
+.ts-form input,.ts-form textarea{background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;width:100%}
+.ts-form textarea{resize:vertical;min-height:120px}
+.ts-form input:focus,.ts-form textarea:focus{outline:2px solid var(--p);outline-offset:1px}
+.btn:disabled{opacity:.6;cursor:wait}
+.tout{min-height:1.4em;margin:10px 0;font-size:.9rem}
+.tout.good{color:var(--g)}.tout.bad{color:var(--o)}
+.ts-list{display:grid;gap:16px}
+.ts-card .ts-h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.ts-card .ts-h small{display:block;color:var(--mut);font-size:.82rem}
+.ts-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--p),var(--g));color:#04202f;font-weight:800;flex:none}
+.ts-card blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}
