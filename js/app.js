@@ -30,7 +30,7 @@
   function show(r) {
     route = ROUTES.includes(r) ? r : 'home';
     document.querySelectorAll('section.pg').forEach(s => s.classList.toggle('on', s.id === 'pg-' + route));
-    HomePage[route === 'home' ? 'start' : 'stop'](); TeamPage[route === 'team' ? 'start' : 'stop']();
+    HomePage[route === 'home' ? 'start' : 'stop'](); TeamPage[route === 'team' ? 'start' : 'stop'](); DashPage[route === 'dash' ? 'start' : 'stop']();
     mark(); window.scrollTo(0, 0); setTimeout(reveal, 30);
   }
   function setLang(l) {
